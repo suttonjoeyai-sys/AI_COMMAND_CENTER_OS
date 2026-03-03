@@ -1,0 +1,55 @@
+{
+    "MISSION": "Build eco tshirt collection v4",
+    "AGENTS_RUN": [
+        "product_engine",
+        "csv_builder"
+    ],
+    "TOTAL_RUNTIME_SECONDS": 135.27,
+    "RESULTS": {
+        "product_engine": [
+            {
+                "title": "Eco-Friendly T-Shirt Collection V4",
+                "description": "Our latest collection is designed with sustainability in mind. Crafted from organic cotton and recycled materials, these t-shirts not only look great but also help reduce environmental impact. Each shirt comes in a recyclable, biodegradable packaging. The V4 edition introduces a new range of vibrant colors and a softer feel, perfect for everyday wear. All proceeds will be donated to ocean clean-up initiatives.",
+                "base_cost": 12.0,
+                "suggested_price": 39.99,
+                "final_price_after_margin": 39.99,
+                "price": 39.99
+            },
+            {
+                "title": "Eco-Friendly T-Shirt Collection V4",
+                "description": "This latest version of our eco t-shirt collection utilizes organic cotton and natural dyes to minimize environmental impact. Each shirt is ethically sourced and produced in a facility powered by renewable energy. The design features a modern yet vintage aesthetic, with options for a full range of sizes and colors, offering a sustainable fashion choice for conscious consumers.",
+                "base_cost": 12.0,
+                "suggested_price": 39.99,
+                "final_price_after_margin": 39.99,
+                "price": 39.99
+            },
+            {
+                "title": "Eco-Conscious T-Shirt Collection V4",
+                "description": "Our fourth edition of the Eco-Conscious T-Shirt Collection focuses on sustainable materials and ethical labor practices. Each shirt is made from organic cotton, featuring unique, earth-inspired designs that promote environmental awareness. The collection includes a range of sizes and colors, with a special edition limited to 500 pieces, ensthy to maintain exclusivity and support local communities. Every shirt sold contributes to funding renewable energy projects, furthering our commitment to a greener planet.",
+                "base_cost": 12.0,
+                "suggested_price": 39.99,
+                "final_price_after_margin": 39.99,
+                "price": 39.99
+            },
+            {
+                "title": "Eco-Friendly T-Shirt Collection V4",
+                "description": "Our latest collection features organic cotton, non-toxic dyes, and recycled materials. Each piece is designed for comfort, style, and sustainability. The eco-friendly t-shirts are perfect for both casual wear and special occasions, making a statement about your commitment to the environment.",
+                "base_cost": 12.0,
+                "suggested_price": 39.99,
+                "final_price_after_margin": 39.99,
+                "price": 39.99
+            },
+            {
+                "title": "Eco-Friendly T-Shirt Collection V4",
+                "description": "This collection features high-quality, organic cotton T-shirts designed to promote sustainable fashion. Each piece is hand-crafted and comes with a 100% biodegradable tag. The collection includes a variety of styles to cater to all age groups, with prints focused on nature and conservation themes.",
+                "base_cost": 12.0,
+                "suggested_price": 39.99,
+                "final_price_after_margin": 39.99,
+                "price": 39.99
+            }
+        ],
+        "csv_builder": {
+            "csv_created": "data\\shopify_upload.csv"
+        }
+    }
+}

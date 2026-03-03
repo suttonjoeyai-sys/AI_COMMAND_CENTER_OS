@@ -1,0 +1,55 @@
+{
+    "MISSION": "Build eco tshirt collection",
+    "AGENTS_RUN": [
+        "product_engine",
+        "csv_builder"
+    ],
+    "TOTAL_RUNTIME_SECONDS": 137.84,
+    "RESULTS": {
+        "product_engine": [
+            {
+                "title": "AI Shirt 1",
+                "description": "\nTitle: **Earth Embrace T-Shirt**\n\nDescription: Wrap yourself in comfort and sustainability with our Earth Embrace T-Shirt, crafted from 100% organic cotton and dyed with natural, non-toxic dyes. This breathable, soft, and durable tee features an embroidered forest scene that represents our commitment to nature. The shirt's organic cotton is ethically sourced, enssoft, and designed to reduce water consumption during manufacturing.\n\nSuggested Price: $35.00 USD",
+                "base_cost": 12.0,
+                "suggested_price": 35.0,
+                "final_price_after_margin": 35.0,
+                "price": 35.0
+            },
+            {
+                "title": "AI Shirt 2",
+                "description": "\n**Title:** Ocean's Embrace Eco T-Shirt\n\n\n**Description:** Dive into sustainability with our Ocean'self Embrace' eco t-shirt. Crafted from organic cotton, this comfortable, earth-friendly garment features a classic fit with a subtle oceanic print to symbolize our commitment to preserving marine life. Each piece is ethically produced, ensuring fair wages and a reduced carbon footprint from minimal transportation methods.\n\n\n**Suggested Price:** $35.00",
+                "base_cost": 12.0,
+                "suggested_price": 35.0,
+                "final_price_after_margin": 35.0,
+                "price": 35.0
+            },
+            {
+                "title": "AI Shirt 3",
+                "description": "\nTITLE: Terra Threads - Earth Embrace Tee\n\nDESCRIPTION: The Terra Threads - Earth Embrace Tee is not just a piece of clothing; it's a statement of environmental consciousness. Crafted from organic bamboo fibers, this t-shirt promises comfort and sustainability. Adorned with a delicate illustration of the earth'gy globe on the front, it serves as a gentle reminder to cherish and protect our planet.\n\n\nDETAILED DESCRIPTION: The eco t-shirt collection features a range of sizes, all made with the highest standards of environmental and social responsibility. The bamboo fibers are ethically sourced, grown without pesticides, and harvested with minimal water usage. The fabric is naturally antimicrobial, hypoallergenic, and odor-resistant, ens",
+                "base_cost": 12.0,
+                "suggested_price": 29.99,
+                "final_price_after_margin": 30.0,
+                "price": 30.0
+            },
+            {
+                "title": "AI Shirt 4",
+                "description": "\nTitle: EarthGuard Tees\n\nDescription: EarthGuard Tees are a line of eco-friendly t-shirts designed to make a statement while respecting the planet. Crafted from recycled organic cotton, these t-shirts are not only sustainable but also boast a comfortable and durable feel. Each shirt is hand-dyed with natural, non-toxic dyes, ensuring that your fashion choices are kind to both your skin and the environment. Our EarthGuard Tees are available in a range of colors and sizes, allowing you to express your personal style while doing the right thing for the Earth.\n\nSuggested Price: $35.00 USD\n\n\nTitle: Forest Whisper Tees\n\nDescription: Imagine the refreshing feel of cool, damp forest air. That's the experience EarthWhisper Tees aim",
+                "base_cost": 12.0,
+                "suggested_price": 35.0,
+                "final_price_after_margin": 35.0,
+                "price": 35.0
+            },
+            {
+                "title": "AI Shirt 5",
+                "description": "\n**Title:** Earth Embrace T-Shirt Collection\n\n\n**Description:** Our Earth Embrace t-shirt collection is designed for the eco-conscious individual who wants to make a statement about sustainability without compromising on style. Each shirt in this line is crafted from 100% organic cotton, ensuring a guilt-free comfort and a feel-good factor that\u2019s as warm as the shirt itself. The designs are inspired by the natural world, featuring calming greens, blues, and earthy browns, with delicate patterns that mimic natural textures. Every piece is a tribute to Mother Earth, promoting environmental awareness with every wear.\n\n\n**Suggested Price:** $45 USD",
+                "base_cost": 12.0,
+                "suggested_price": 45.0,
+                "final_price_after_margin": 45.0,
+                "price": 45.0
+            }
+        ],
+        "csv_builder": {
+            "csv_created": "data\\shopify_upload.csv"
+        }
+    }
+}

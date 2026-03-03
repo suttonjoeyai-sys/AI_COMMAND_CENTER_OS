@@ -1,0 +1,61 @@
+{
+    "runs": [
+        {
+            "timestamp": "2026-03-03 12:38:45",
+            "product_count": 5
+        },
+        {
+            "timestamp": "2026-03-03 12:46:27",
+            "product_count": 0
+        }
+    ],
+    "products": [
+        "climate-minimalism",
+        "ocean-is-rising",
+        "save-the-turtles",
+        "zero-waste-club",
+        "eco-future"
+    ],
+    "skus": [
+        "TSH-4B7F6C",
+        "TSH-827115",
+        "TSH-602A29",
+        "TSH-9DA249",
+        "TSH-C2C3E1",
+        "TSH-E0C6FA",
+        "TSH-A82BC1",
+        "TSH-CDD6F6",
+        "TSH-9CBEA7",
+        "TSH-3F29B9",
+        "TSH-A1A9D2",
+        "TSH-AD4F6B",
+        "TSH-E6A62F",
+        "TSH-7A5363",
+        "TSH-2A945C",
+        "TSH-A94D80",
+        "TSH-F3FA19",
+        "TSH-EE2BC5",
+        "TSH-3DC09D",
+        "TSH-0B623A",
+        "TSH-A1739A",
+        "TSH-050EFA",
+        "TSH-02E19D",
+        "TSH-38911F",
+        "TSH-CF2F06",
+        "TSH-B54DA0",
+        "TSH-BA033E",
+        "TSH-B01F6B",
+        "TSH-63034B",
+        "TSH-71AA8A",
+        "TSH-F46444",
+        "TSH-3EE179",
+        "TSH-B8F1C9",
+        "TSH-9D4177",
+        "TSH-B1481D",
+        "TSH-5DC4F7",
+        "TSH-FB7A39",
+        "TSH-AE9219",
+        "TSH-D7F42D",
+        "TSH-8A66B3"
+    ]
+}

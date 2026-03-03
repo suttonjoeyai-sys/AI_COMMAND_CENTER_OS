@@ -1,0 +1,15 @@
+{
+    "MISSION": "Create csv",
+    "AGENTS_RUN": [
+        "csv_builder"
+    ],
+    "TOTAL_RUNTIME_SECONDS": 0.01,
+    "RESULTS": {
+        "csv_builder": {
+            "category": "execution",
+            "output": {
+                "csv_file_created": "data\\shopify_upload.csv"
+            }
+        }
+    }
+}
